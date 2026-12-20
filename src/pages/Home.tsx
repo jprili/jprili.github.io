@@ -37,7 +37,7 @@ const SurfaceLink = (
                     <a 
                         href={props.to} 
                         download={props.download || null}
-                        target="_blank"
+                        target="_self"
                     >
                         {props.display}
                     </a>
